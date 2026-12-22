@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian Gooding: web apps</title>
+<meta name="description" content="Phone-friendly web apps by Brian Gooding: wild food and water finder, quiet water for insect photography, golden hour times, Git guide, and Texas housing support finder.">
+<style>
+  :root { color-scheme: light dark; --fg:#1d2420; --bg:#f6f4ee; --card:#fff; --muted:#5b665f; --accent:#2f6b4f; --line:#dcd8cc; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8ece9; --bg:#151a17; --card:#1e2521; --muted:#a3aea7; --accent:#7cc4a0; --line:#2f3a34; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 6px; }
+  .lede { color:var(--muted); margin:0 0 32px; }
+  ul { list-style:none; margin:0; padding:0; display:grid; gap:14px; }
+  a.app { display:block; padding:16px 18px; background:var(--card); border:1px solid var(--line); border-radius:12px; color:inherit; text-decoration:none; }
+  a.app:hover, a.app:focus-visible { border-color:var(--accent); outline:2px solid var(--accent); outline-offset:2px; }
+  .name { font-weight:650; color:var(--accent); display:block; }
+  .desc { color:var(--muted); font-size:.95rem; }
+  footer { margin-top:36px; color:var(--muted); font-size:.9rem; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Brian Gooding: web apps</h1>
+  <p class="lede">Free, phone-friendly tools I design and build with AI coding tools. No sign-up.</p>
+  <ul>
+    <li><a class="app" href="https://briangooding.github.io/lost-in-nature/"><span class="name">Lost in Nature</span><span class="desc">Find edible plants, fungi, insects, medicinal herbs and likely drinking water near any location. Save areas for offline use.</span></a></li>
+    <li><a class="app" href="https://briangooding.github.io/quiet-water-finder/"><span class="name">Quiet Water Finder</span><span class="desc">Public land beside ponds, streams and springs in the US, ranked for photographing aquatic insects.</span></a></li>
+    <li><a class="app" href="https://briangooding.github.io/golden-hour/"><span class="name">Golden Hour</span><span class="desc">Golden hour timing for photography.</span></a></li>
+    <li><a class="app" href="https://briangooding.github.io/housing-support-finder/"><span class="name">Housing Support Finder</span><span class="desc">Housing, help at home, mental health care and financial help in Texas for older adults and the people helping them.</span></a></li>
+    <li><a class="app" href="https://briangooding.github.io/git-concepts/"><span class="name">Git Field Guide</span><span class="desc">Learn Git and GitHub on Windows step by step, with a glossary and a practice terminal in your browser.</span></a></li>
+    <li><a class="app" href="https://briangooding.github.io/audio/"><span class="name">Audio plugins and tools</span><span class="desc">VST3 plugins and tools: Infinite Bow, Wind Morph, Photo Freq, an audio sampler and an ear-training app.</span></a></li>
+    <li><a class="app" href="https://briangooding.github.io/poetry-dashboard/"><span class="name">Poetry statistics</span><span class="desc">A dashboard for a body of poetry.</span></a></li>
+  </ul>
+  <footer>Source code on <a href="https://github.com/briangooding">GitHub</a>.</footer>
+</main>
+</body>
+</html>
